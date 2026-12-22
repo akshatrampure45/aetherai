@@ -11,7 +11,18 @@ AI search, research and agent platform: chat, web search, your own files (PDF, D
 If Windows blocks .bat files or a library (spaCy), use the commands above. The app falls back automatically.
 
 ## Stack
-Python, FastAPI, Uvicorn, Pydantic, SQLite, JWT authentication, LangChain, LangGraph, NLTK, pandas, NumPy, Plotly, pypdf, python-docx, openpyxl, HTML, CSS, JavaScript, Groq language and vision models, Pollinations for image creation.
+| Layer | Technology |
+|---|---|
+| Language | Python |
+| Backend | FastAPI, Uvicorn, Pydantic |
+| Database | SQLite |
+| Authentication | JWT |
+| Frontend | HTML, CSS, JavaScript, Plotly.js |
+| AI frameworks | LangChain, LangGraph, NLTK |
+| Data processing | pandas, NumPy |
+| File handling | pypdf, python-docx, openpyxl |
+| Language and vision models | Groq |
+| Image creation | Pollinations |
 
 # Features
 Chat with saved conversations. Every chat keeps its own history in the sidebar.
