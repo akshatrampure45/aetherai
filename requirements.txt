@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+httpx
+PyJWT
+pypdf
+python-docx
+pandas
+openpyxl
+langchain-core
+langchain-text-splitters
+langgraph
+nltk
+spacy
+redis
