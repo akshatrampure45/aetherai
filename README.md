@@ -11,8 +11,15 @@ AI search, research and agent platform: chat, web search, your own files (PDF, D
 If Windows blocks .bat files or a library (spaCy), use the commands above. The app falls back automatically.
 
 ## Stack
-FastAPI, SQLite, JWT, LangChain (splitter, prompts), LangGraph (agent graph), NLTK, spaCy (optional), Hugging Face embeddings,
-Groq models (answers + vision), pandas/NumPy/Plotly, optional Tavily/Brave/Firecrawl, optional Redis, Docker, GitHub Actions CI, Prometheus.
+Python, FastAPI, Uvicorn, Pydantic, SQLite, JWT authentication, LangChain, LangGraph, NLTK, pandas, NumPy, Plotly, pypdf, python-docx, openpyxl, HTML, CSS, JavaScript, Groq language and vision models, Pollinations for image creation.
 
-## Not included
-PostgreSQL (uses SQLite), DuckDB, Ragas/DeepEval (a lightweight quality check is built in).
+# Features
+Chat with saved conversations. Every chat keeps its own history in the sidebar.
+Web search with source cards, a reliability rating and a grounding score.
+File upload for PDF, Word, text, spreadsheet and image files. Images are read by a vision model.
+Data analysis that calculates statistics with pandas and draws bar, line, scatter and histogram charts with Plotly.
+Image creation from a text description.
+Secure sign in with a private account for every user.
+A clean dark interface with live streaming answers.
+
+
